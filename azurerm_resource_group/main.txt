@@ -1,0 +1,19 @@
+
+resource "azurerm_resource_group" "resource_group" {
+  for_each = var.rgs
+  name     = each.value.name
+  location = each.value.location
+}
+
+
+
+
+resource "azurerm_virtual_network" "virtual_network" {
+  for_each = var.vnet
+  name                = each.value.name
+  location            = each.value.loacation
+  resource_group_name = each.value. resource_group
+  address_space       = each.value.address_space
+}
+
+

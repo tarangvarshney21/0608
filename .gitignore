@@ -1,5 +1,7 @@
 # Local .terraform directories
 .terraform/
+azurerm_subnet/
+azurerm_resource_group/tt.txt
 
 # .tfstate files
 *.tfstate
